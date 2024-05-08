@@ -24,18 +24,19 @@ You will need the following components and software to build this device:
 2. ESP8266 (eg: NODE MCU or D1 MINI)
 3. RF 435MHz Transmitter (eg: [FileZilla](https://filezilla-project.org/download.php?type=client))
 
-**Disclaimer:** This Key Fob Jammer is provided as an open-source project, and its use and distribution are governed by the terms of the applicable open-source licenses. As the creator of this device and its associated documentation, neither I nor HYPESEC INFOTECH LLP accept any responsibility or liability for the misuse or unintended consequences of the Key Fob Jammer.
+``**Disclaimer:** This Key Fob Jammer is provided as an open-source project, and its use and distribution are governed by the terms of the applicable open-source licenses. As the creator of this device and its associated documentation, neither I nor HYPESEC INFOTECH LLP accept any responsibility or liability for the misuse or unintended consequences of the Key Fob Jammer.``
 
 ### Supported Devices
 
 This software is written for the ESP8266. There are plenty of development boards available, all you need to do is choose one. The ESP8285, which is basically just an ESP8266 with embedded flash memory, is also supported. The ESP32 is not supported!
 
 #### NODE MCU & D1 MINI
+This is the recommended board for beginners that want to learn more about electronics and programming.<br><br>
+<img src="https://github.com/HackerNowful/key-fob-Jammer/blob/main/img/nodemcu.jpg" alt="Flasher Image" width="500" height="300"><br>
 
-This is the recommended board for beginners that want to learn more about electronics and programming.
 
-The NodeMCU is an open source project and there are many companies producing it. The most known one is Amica. There is also a Lolin NodeMCU v3 but don’t get confused by any version number.
-
+The NodeMCU is an open source project and there are many companies producing it. The most known one is Amica. There is also a Lolin NodeMCU v3 but don’t get confused by any version number.<br><br>
+![Flasher Image](https://raw.githubusercontent.com/HackerNowful/key-fob-Jammer/main/img/esp8266all.webp)<br><br>
 I always recommend the Wemos d1 mini because it also has the same esp8266 12e chipset and it's very compact as well.
 
 If you go for the NodeMCU I always recommend the v1.0 (might be sold under a different version number). It’s the board from Amica. It is cheap, breadboard friendly and uses the cp2102, a better alternative to the old CH340 USB to serial chip.
@@ -55,7 +56,9 @@ You can get that flasher on our [Key-Fob Jammer source file](https://github.com/
 You can download the firmware and flasher on our [GitHub page](https://github.com/HackerNowful/key-fob-Jammer).
 
 #### Flashing the firmware bin file
-
+<br><br>
+![Flasher Image](https://raw.githubusercontent.com/HackerNowful/key-fob-Jammer/main/img/image.avif)
+<br>
 1. Select the COM port,
 2. Go to config and select your Key_Fob_Jammer_with_d1_mini.bin file at 0x000000 .
 3. Go back to Operation and click Flash.
@@ -65,6 +68,8 @@ You can download the firmware and flasher on our [GitHub page](https://github.co
 If you can't flash the firmware via flasher or you don't have a flasher, use our [Web-Flash](https://pandapod.hypesecinfotech.com/Web-flash/). Follow the instructions on that Web-Flasher page.
 
 ### Circuit Connection
+<br><br>
+![Flasher Image](https://github.com/HackerNowful/key-fob-Jammer/blob/main/img/Circuit.png)<br><br>
 
 | RF Transmitter Pin | D1 Mini Pin |
 | ------------------ | ----------- |
